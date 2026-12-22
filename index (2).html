@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Headline 24 — Daily News, All in One Place</title>
+  <meta name="theme-color" content="#D9232E" />
+  <meta name="description" content="Headline 24 — Daily News, All in One Place. India, World, Bihar, Tech, AI, Sports, Business & Entertainment updates." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f3f4f6;
+      --card: #ffffff;
+      --card-tint: #fff1f2;
+      --cream: #fdf6f0;
+      --text: #171717;
+      --muted: #525252;
+      --border: #e5e7eb;
+      --primary: #d9232e;
+      --breaking: #e51e26;
+      --brand-dark: #1f0308;
+      --tagline: #4a3a3d;
+      --badge-shadow: 0 4px 12px rgba(74, 13, 24, 0.14);
+    }
+
+    body.dark {
+      --bg: #111111;
+      --surface: #1f1f1f;
+      --card: #1a1a1a;
+      --card-tint: #261416;
+      --cream: #221c1d;
+      --text: #f5f5f5;
+      --muted: #a3a3a3;
+      --border: #2e2e2e;
+      --brand-dark: #fdf6f0;
+      --tagline: #d4d4d4;
+      --badge-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+      padding-bottom: 72px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .app-shell {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 14px 8px;
+      margin: 0 -14px;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .logo-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: #fdf6f0;
+      border: 1.5px solid #d8b8ae;
+      box-shadow: var(--badge-shadow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      line-height: 1.1;
+    }
+
+    .brand-wordmark {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 900;
+      font-size: 1.38rem;
+      color: var(--brand-dark);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-24 {
+      background: linear-gradient(135deg, #a6111d 0%, #560711 100%);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 2px 7px;
+      border-radius: 6px;
+      letter-spacing: 0.02em;
+      box-shadow: 0 2px 6px rgba(86, 7, 17, 0.35);
+    }
+
+    .brand-tagline {
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--tagline);
+      letter-spacing: 0.02em;
+      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-install {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    /* Utility bar directly below logo */
+    .utility-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+      padding-top: 7px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .utility-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .city-select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 0.73rem;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .weather-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--surface);
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .clock-pill {
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* Search */
+    .search-wrap {
+      margin: 12px 0 10px;
+      position: relative;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 11px 40px 11px 38px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1rem;
+      cursor: pointer;
+      display: none;
+    }
+
+    /* Top Tabs */
+    .top-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .tab-btn {
+      padding: 9px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Category Pills */
+    .cat-pills {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+
+    .cat-pills::-webkit-scrollbar { display: none; }
+
+    .cat-pill {
+      flex-shrink: 0;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .cat-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* News Card with Red Top Header Bar */
+    .news-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      cursor: pointer;
+      transition: transform 0.15s;
+    }
+
+    .news-card:active {
+      transform: scale(0.992);
+    }
+
+    .card-red-bar {
+      background: var(--breaking);
+      color: #ffffff;
+      padding: 8px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .red-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ffe4e6;
+      flex-shrink: 0;
+      animation: pulse 1.6s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    .source-pill {
+      background: rgba(0, 0, 0, 0.24);
+      color: #fff;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    .card-img-wrap {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--surface);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-body {
+      background: var(--card-tint);
+      padding: 14px 15px 15px;
+    }
+
+    .card-body {
+      padding: 13px 15px 14px;
+    }
+
+    .meta-row {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    .hero-title {
+      font-size: 1.28rem;
+      font-weight: 800;
+      line-height: 1.28;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      line-height: 1.32;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .action-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .action-btn.saved {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    /* Daily Briefing Card */
+    .briefing-card {
+      background: var(--cream);
+      border: 1.5px solid #d8b8ae;
+      border-radius: 16px;
+      padding: 14px 15px;
+      margin-bottom: 18px;
+    }
+
+    .briefing-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .briefing-badge {
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .briefing-title {
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: var(--brand-dark);
+      margin-top: 2px;
+    }
+
+    .briefing-sub {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .briefing-toggle {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .briefing-list {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .briefing-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 11px;
+      cursor: pointer;
+    }
+
+    .briefing-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .briefing-item-cat {
+      font-size: 0.67rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-transform: uppercase;
+    }
+
+    .briefing-item-text {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    /* Categories Grid */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 560px) {
+      .cat-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .cat-tile {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .cat-tile strong { font-size: 0.96rem; }
+    .cat-tile span { font-size: 0.76rem; color: var(--muted); }
+
+    /* Empty State */
+    .empty-state {
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--surface);
+      border-radius: 16px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      z-index: 40;
+      padding: 6px 0 8px;
+    }
+
+    .nav-item {
+      background: none;
+      border: none;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .nav-item.active {
+      color: var(--primary);
+    }
+
+    .nav-icon { font-size: 1.15rem; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--card);
+      color: var(--text);
+      width: 100%;
+      max-width: 600px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      position: relative;
+    }
+
+    .modal-close {
+      position: sticky;
+      top: 10px;
+      float: right;
+      margin: 10px 10px 0 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(0, 0, 0, 0.65);
+      color: #fff;
+      font-size: 1.1rem;
+      cursor: pointer;
+      z-index: 5;
+    }
+
+    .modal-pad { padding: 16px; }
+
+    .install-step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      margin-top: 10px;
+      font-size: 0.85rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 78px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #171717;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      z-index: 80;
+      display: none;
+    }
+
+    .toast.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <div class="header-top">
+        <div class="brand" onclick="setTab('home')">
+          <div class="logo-badge" aria-label="Headline 24 Logo">
+            <svg viewBox="0 0 120 120" width="42" height="42" xmlns="http://www.w3.org/2000/svg">
+              <!-- Globe -->
+              <circle cx="58" cy="46" r="28" fill="#5A0F1D"/>
+              <path d="M40 32c8-5 19-6 27-2-4 5-10 6-14 11-5 6-12 2-13-9z" fill="#FDF6F0" opacity="0.92"/>
+              <path d="M58 24c10 2 18 10 20 20-5-1-10-4-14-3-4 1-6-10-6-17z" fill="#FDF6F0" opacity="0.88"/>
+              <path d="M36 46c6-2 10 4 12 10-4 2-10-1-12-10z" fill="#FDF6F0" opacity="0.85"/>
+              <!-- Folded Newspaper -->
+              <g transform="rotate(-11 58 66)">
+                <rect x="26" y="48" width="64" height="36" rx="3" fill="#FDF6F0" stroke="#3A0A12" stroke-width="3"/>
+                <text x="58" y="64" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="14" fill="#220308">NEWS</text>
+                <line x1="33" y1="71" x2="83" y2="71" stroke="#3A0A12" stroke-width="2.5"/>
+                <line x1="33" y1="77" x2="66" y2="77" stroke="#5A0F1D" stroke-width="2.5"/>
+                <rect x="70" y="73" width="13" height="7" fill="#5A0F1D"/>
+              </g>
+              <!-- Orbit Swoosh -->
+              <path d="M12 68 C 20 98, 108 66, 104 34 C 102 22, 86 20, 78 24" fill="none" stroke="#220308" stroke-width="4.5" stroke-linecap="round"/>
+              <!-- Sparkles -->
+              <path d="M92 14 L94 21 L101 23 L94 25 L92 32 L90 25 L83 23 L90 21 Z" fill="#220308"/>
+              <path d="M20 34 L21.5 39 L26.5 40.5 L21.5 42 L20 47 L18.5 42 L13.5 40.5 L18.5 39 Z" fill="#5A0F1D"/>
+              <!-- Flying Bird Accent -->
+              <path d="M88 94 C94 86, 102 84, 108 80 C104 88, 106 94, 102 98 C98 94, 93 96, 88 94 Z" fill="#220308"/>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title">
+              <span class="brand-wordmark">Headline</span>
+              <span class="brand-24">24</span>
+            </div>
+            <div class="brand-tagline">Daily News, All in One Place</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn-install" onclick="openInstallModal()">⬇ Install App</button>
+          <button class="btn-icon" id="themeBtn" onclick="toggleTheme()" aria-label="Toggle Dark Mode">🌙</button>
+        </div>
+      </div>
+
+      <!-- Location, Live Clock & Weather directly below Logo -->
+      <div class="utility-bar">
+        <div class="utility-group">
+          <label for="citySelect">📍</label>
+          <select id="citySelect" class="city-select" onchange="changeCity(this.value)">
+            <option value="26.15,85.90,Satbhaiya Ram Nagar, Bihar">Satbhaiya Ram Nagar, BR</option>
+            <option value="25.59,85.13,Patna, Bihar">Patna, Bihar</option>
+            <option value="28.61,77.20,New Delhi, DL">New Delhi, DL</option>
+            <option value="19.07,72.87,Mumbai, MH">Mumbai, Maharashtra</option>
+            <option value="22.57,88.36,Kolkata, WB">Kolkata, West Bengal</option>
+            <option value="12.97,77.59,Bengaluru, KA">Bengaluru, Karnataka</option>
+            <option value="26.84,80.94,Lucknow, UP">Lucknow, UP</option>
+            <option value="26.91,75.78,Jaipur, RJ">Jaipur, Rajasthan</option>
+          </select>
+          <span class="weather-pill" id="weatherPill">⛅ 24°C • Clear</span>
+        </div>
+        <div class="clock-pill" id="liveClock">Tue, Dec 22, 2026 • 01:00 PM</div>
+      </div>
+    </header>
+
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input id="searchInput" class="search-input" type="text" placeholder="Search headlines, topics, state or city..." oninput="onSearchInput(this.value)" />
+      <button id="searchClear" class="search-clear" onclick="clearSearch()" aria-label="Clear search">✕</button>
+    </div>
+
+    <div class="top-tabs">
+      <button class="tab-btn active" id="tab-home" onclick="setTab('home')">Home</button>
+      <button class="tab-btn" id="tab-categories" onclick="setTab('categories')">Categories</button>
+      <button class="tab-btn" id="tab-bookmarks" onclick="setTab('bookmarks')">Bookmarks</button>
+    </div>
+
+    <div class="cat-pills" id="catPills"></div>
+
+    <main id="mainContent"></main>
+  </div>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" id="nav-home" onclick="setTab('home')">
+      <span class="nav-icon">🏠</span><span>HOME</span>
+    </button>
+    <button class="nav-item" id="nav-categories" onclick="setTab('categories')">
+      <span class="nav-icon">⊞</span><span>CATEGORY</span>
+    </button>
+    <button class="nav-item" id="nav-bookmarks" onclick="setTab('bookmarks')">
+      <span class="nav-icon">🔖</span><span>BOOKMARK</span>
+    </button>
+    <button class="nav-item" id="nav-install" onclick="openInstallModal()">
+      <span class="nav-icon">📲</span><span>INSTALL</span>
+    </button>
+  </nav>
+
+  <!-- Article Details Modal -->
+  <div class="modal-backdrop" id="articleModal" onclick="if(event.target===this) closeArticleModal()">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeArticleModal()">✕</button>
+      <div id="articleModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Install App Modal -->
+  <div class="modal-backdrop" id="installModal" onclick="if(event.target===this) closeInstallModal()">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeInstallModal()">✕</button>
+      <div class="modal-pad">
+        <h2 style="font-size:1.25rem;font-weight:900;margin-bottom:4px;">Install Headline 24 App</h2>
+        <p style="font-size:0.84rem;color:var(--muted);">Add Headline 24 to your home screen for instant, full-screen access.</p>
+        <div class="install-step">
+          <strong>🤖 Android (Chrome)</strong><br />
+          Tap the <strong>⋮ (3 dots)</strong> menu in the top-right corner, then tap <strong>"Add to Home screen"</strong> or <strong>"Install app"</strong>.
+        </div>
+        <div class="install-step">
+          <strong>🍎 iPhone / iPad (Safari)</strong><br />
+          Tap the <strong>Share (□↑)</strong> button at the bottom, scroll down, and tap <strong>"Add to Home Screen"</strong>.
+        </div>
+        <div class="install-step">
+          <strong>💻 Desktop (Chrome / Edge)</strong><br />
+          Click the <strong>Install icon</strong> on the right side of the browser address bar.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const CATEGORIES = ["All", "India", "World", "Technology", "AI", "Bihar", "Education", "Sports", "Business", "Entertainment"];
+
+    const CAT_GRADIENTS = {
+      India: ["#b91c1c", "#7f1d1d"],
+      World: ["#1d4ed8", "#1e3a8a"],
+      Technology: ["#0f766e", "#134e4a"],
+      AI: ["#6d28d9", "#4c1d95"],
+      Bihar: ["#c2410c", "#7c2d12"],
+      Education: ["#047857", "#064e3b"],
+      Sports: ["#be123c", "#881337"],
+      Business: ["#334155", "#0f172a"],
+      Entertainment: ["#a21caf", "#701a75"]
+    };
+
+    function makeSvgThumb(cat, label) {
+      const [c1, c2] = CAT_GRADIENTS[cat] || ["#d9232e", "#7f1d1d"];
+      const safeLabel = (label || cat).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+      const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'>
+        <defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+          <stop offset='0%' stop-color='${c1}'/><stop offset='100%' stop-color='${c2}'/>
+        </linearGradient></defs>
+        <rect width='800' height='450' fill='url(#g)'/>
+        <circle cx='680' cy='80' r='140' fill='white' fill-opacity='0.08'/>
+        <circle cx='120' cy='380' r='170' fill='white' fill-opacity='0.06'/>
+        <text x='40' y='80' fill='white' fill-opacity='0.85' font-family='sans-serif' font-size='24' font-weight='800' letter-spacing='3'>HEADLINE 24 • ${cat.toUpperCase()}</text>
+        <text x='40' y='245' fill='white' font-family='Georgia, serif' font-size='38' font-weight='900'>${safeLabel}</text>
+      </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    const ARTICLES = [
+      { id: 1, breaking: true, category: "India", source: "PTI India", date: "Dec 22, 2026", time: "12:45 PM", title: "India Launches Next-Gen Digital Education Grid Across 50,000 Rural Schools", desc: "A unified high-speed fiber and interactive smart-classroom initiative goes live across rural blocks in Bihar, UP, and 14 other states.", image: "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=900&q=80", thumbText: "Digital Education Grid" },
+      { id: 2, category: "India", source: "ANI News", date: "Dec 22, 2026", time: "11:30 AM", title: "Vande Bharat Sleeper Express Begins Trial Runs on Patna–New Delhi Route", desc: "Overnight high-speed rail service promises faster travel time, modern berth ergonomics, and enhanced safety monitoring.", image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=900&q=80", thumbText: "Vande Bharat Sleeper" },
+      { id: 3, category: "India", source: "The Hindu", date: "Dec 22, 2026", time: "10:15 AM", title: "PM Surya Ghar Scheme Crosses 25 Lakh Rooftop Solar Installations", desc: "Subsidy disbursements have been streamlined through direct benefit transfers to accelerate clean energy adoption.", image: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=900&q=80", thumbText: "Rooftop Solar Milestone" },
+      { id: 4, category: "India", source: "Indian Express", date: "Dec 22, 2026", time: "09:00 AM", title: "Winter Fog Advisory Issued for North India Rail & Flight Operations", desc: "Dense fog is expected across Delhi-NCR, UP, and Bihar mornings over the next 48 hours; passengers advised to check live status.", image: "https://images.unsplash.com/photo-1485236715568-ddc5ee6ca227?w=900&q=80", thumbText: "North India Fog Alert" },
+
+      { id: 5, category: "Bihar", source: "Dainik Bhaskar", date: "Dec 22, 2026", time: "12:20 PM", title: "Patna Metro Phase-1 Corridors Report 92% Completion Ahead of Schedule", desc: "Elevated station finishing and signaling trials are underway along the Danapur–Khemnichak priority stretch.", image: "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900&q=80", thumbText: "Patna Metro Update" },
+      { id: 6, category: "Bihar", source: "Hindustan", date: "Dec 22, 2026", time: "11:05 AM", title: "Darbhanga–Madhubani Highway Expansion Approved for Four-Lane Upgrade", desc: "The upgraded corridor will cut travel times for commuters and improve agricultural logistics across North Bihar.", image: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=900&q=80", thumbText: "Bihar Highway Upgrade" },
+      { id: 7, category: "Bihar", source: "Prabhat Khabar", date: "Dec 22, 2026", time: "09:40 AM", title: "Bihar Tourism Unveils New Heritage Circuit Connecting Nalanda, Rajgir & Gaya", desc: "Dedicated electric buses and digital audio guides launched to boost winter tourist arrivals.", image: "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=900&q=80", thumbText: "Bihar Heritage Circuit" },
+      { id: 8, category: "Bihar", source: "ANI Bihar", date: "Dec 22, 2026", time: "08:30 AM", title: "Makhana Export Hub in North Bihar Hits Record International Demand", desc: "GI-tagged Mithila makhana shipments grew by 38% this quarter with new packaging units opening in Madhubani.", image: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=900&q=80", thumbText: "Mithila Makhana Hub" },
+
+      { id: 9, category: "World", source: "Reuters", date: "Dec 22, 2026", time: "12:10 PM", title: "Global Climate Fund Approves $12B Package for Coastal Flood Resilience", desc: "New financing will support early warning radar systems and green seawall infrastructure across South Asia.", image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&q=80", thumbText: "Global Climate Fund" },
+      { id: 10, category: "World", source: "BBC World", date: "Dec 22, 2026", time: "10:50 AM", title: "European Rail Network Launches Unified Single-Ticket Booking Platform", desc: "Travelers can now book cross-border high-speed journeys spanning 14 European countries in one checkout.", image: "https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=900&q=80", thumbText: "Europe Rail Platform" },
+      { id: 11, category: "World", source: "AP News", date: "Dec 22, 2026", time: "09:15 AM", title: "Japan Unveils Next-Generation Solid-State EV Battery Pilot Plant", desc: "The facility targets 10-minute fast charging and higher thermal stability for commercial electric vehicles.", image: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=900&q=80", thumbText: "EV Battery Plant" },
+
+      { id: 12, category: "Technology", source: "TechCrunch", date: "Dec 22, 2026", time: "12:00 PM", title: "ISRO Tests Indigenous High-Throughput Satellite Broadband Terminal", desc: "Affordable terminals aim to deliver 100 Mbps internet to remote villages and maritime vessels across India.", image: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=900&q=80", thumbText: "ISRO Satellite Net" },
+      { id: 13, category: "Technology", source: "The Verge", date: "Dec 22, 2026", time: "10:40 AM", title: "5G-Advanced Field Trials Show 3x Faster Upload Speeds in Indian Metros", desc: "Telecom operators demonstrate ultra-low-latency streaming and cloud gaming over upgraded standalone towers.", image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&q=80", thumbText: "5G-Advanced Trials" },
+      { id: 14, category: "Technology", source: "Wired", date: "Dec 22, 2026", time: "09:20 AM", title: "India Semiconductor Mission Signs New Chip Packaging Facility Agreement", desc: "Commercial ATMP production will create over 6,000 skilled engineering jobs in the coming year.", image: "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=900&q=80", thumbText: "Chip Packaging Hub" },
+
+      { id: 15, category: "AI", source: "MIT Tech Review", date: "Dec 22, 2026", time: "12:30 PM", title: "Multilingual AI Tutors Roll Out in 12 Indian Languages for Board Students", desc: "Adaptive voice and text tools help students practice mathematics and science in Hindi, Maithili, Bengali, and Tamil.", image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=80", thumbText: "Multilingual AI Tutors" },
+      { id: 16, category: "AI", source: "Analytics India", date: "Dec 22, 2026", time: "11:10 AM", title: "AI-Assisted Weather Models Improve District-Level Rainfall Forecasts", desc: "High-resolution neural forecasting cuts lead times for localized thunderstorm and heatwave advisories.", image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=900&q=80", thumbText: "AI Weather Models" },
+      { id: 17, category: "AI", source: "OpenAI Watch", date: "Dec 22, 2026", time: "09:50 AM", title: "Indian Hospitals Adopt AI Screening Tools for Early Eye Care Detection", desc: "Portable retinal scanners paired with on-device models cut screening time to under two minutes in rural camps.", image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900&q=80", thumbText: "AI Healthcare Tools" },
+
+      { id: 18, category: "Education", source: "Careers360", date: "Dec 22, 2026", time: "11:55 AM", title: "CBSE & State Boards Release Unified 2027 Exam Preparation Guidelines", desc: "Sample papers emphasize competency-based problem solving and practical lab assessments.", image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900&q=80", thumbText: "2027 Exam Guidelines" },
+      { id: 19, category: "Education", source: "Education Times", date: "Dec 22, 2026", time: "10:25 AM", title: "BPSC & SSC Announce Combined Calendar for Early 2027 Recruitment Exams", desc: "Candidates can download tentative exam dates and syllabus PDFs from official state portals.", image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=900&q=80", thumbText: "2027 Exam Calendar" },
+      { id: 20, category: "Education", source: "LiveMint Edu", date: "Dec 22, 2026", time: "08:50 AM", title: "IITs Launch Free Certificate Courses in Data Science and Renewable Energy", desc: "Open to undergraduate students and working professionals with flexible weekend assessments.", image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=900&q=80", thumbText: "Free IIT Courses" },
+
+      { id: 21, category: "Sports", source: "ESPN Cricinfo", date: "Dec 22, 2026", time: "12:15 PM", title: "India Clinches Thrilling Last-Over Victory in Home T20I Series Decider", desc: "Strong death-over bowling and a fearless half-century sealed the series win in front of a packed stadium.", image: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=900&q=80", thumbText: "India T20I Victory" },
+      { id: 22, category: "Sports", source: "Sportstar", date: "Dec 22, 2026", time: "10:35 AM", title: "Neeraj Chopra Begins Winter Conditioning Camp Ahead of 2027 Athletics Season", desc: "Coach highlights improved core strength and technical consistency ahead of Diamond League openers.", image: "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=900&q=80", thumbText: "Athletics Prep 2027" },
+      { id: 23, category: "Sports", source: "Khel Now", date: "Dec 22, 2026", time: "09:10 AM", title: "Bihar Sports Academy Expands Youth Football & Cricket Scholarship Program", desc: "District trials will open across 38 districts next month for under-17 boys and girls.", image: "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=900&q=80", thumbText: "Bihar Youth Sports" },
+
+      { id: 24, category: "Business", source: "Economic Times", date: "Dec 22, 2026", time: "12:05 PM", title: "Sensex & Nifty Close Higher Led by Banking, IT, and Auto Rally", desc: "Strong domestic institutional inflows lifted benchmark indices amid upbeat quarterly earnings projections.", image: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=900&q=80", thumbText: "Market Rally Update" },
+      { id: 25, category: "Business", source: "Moneycontrol", date: "Dec 22, 2026", time: "10:45 AM", title: "UPI Crosses New Monthly Record With 18 Billion Seamless Transactions", desc: "Merchant QR adoption in tier-3 towns and rural markets drove double-digit growth.", image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900&q=80", thumbText: "UPI New Record" },
+      { id: 26, category: "Business", source: "Business Standard", date: "Dec 22, 2026", time: "09:30 AM", title: "MSME Credit Guarantee Scheme Adds Fast-Track Digital Approval Window", desc: "Small enterprises can now secure collateral-free working capital loans within 48 hours.", image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&q=80", thumbText: "MSME Digital Loans" },
+
+      { id: 27, category: "Entertainment", source: "Bollywood Hungama", date: "Dec 22, 2026", time: "11:40 AM", title: "Holiday Box Office Surges as Family Drama Opens to Packed Theatres", desc: "Strong word-of-mouth and positive critic reviews drive record advance bookings across multiplexes.", image: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=900&q=80", thumbText: "Box Office Surge" },
+      { id: 28, category: "Entertainment", source: "Variety India", date: "Dec 22, 2026", time: "10:05 AM", title: "Regional Cinema Shines at National Film Awards Preview Showcase", desc: "Independent filmmakers from Bihar, Kerala, and Assam earn top praise for grounded storytelling.", image: "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=900&q=80", thumbText: "Regional Cinema" },
+      { id: 29, category: "Entertainment", source: "Film Companion", date: "Dec 22, 2026", time: "08:45 AM", title: "Major Music Festival Announces Multi-City India Winter Tour Lineup", desc: "Folk fusion, classical, and indie artists will perform in Patna, Delhi, Mumbai, and Kolkata.", image: "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=900&q=80", thumbText: "India Music Tour" }
+    ];
+
+    const DAILY_BRIEFING = [
+      { id: 1, cat: "India", text: "Digital Education Grid launches across 50,000 rural schools." },
+      { id: 5, cat: "Bihar", text: "Patna Metro Phase-1 reports 92% completion ahead of schedule." },
+      { id: 9, cat: "World", text: "Global Climate Fund approves $12B coastal flood resilience package." },
+      { id: 15, cat: "AI", text: "Multilingual AI tutors roll out in 12 Indian languages for students." },
+      { id: 21, cat: "Sports", text: "India clinches thrilling last-over victory in T20I series decider." }
+    ];
+
+    let state = {
+      tab: "home",
+      category: "All",
+      search: "",
+      briefingOpen: true,
+      bookmarks: JSON.parse(localStorage.getItem("h24_bookmarks") || "[]")
+    };
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      setTimeout(() => el.classList.remove("show"), 2000);
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+      const isDark = document.body.classList.contains("dark");
+      document.getElementById("themeBtn").textContent = isDark ? "☀️" : "🌙";
+      localStorage.setItem("h24_theme", isDark ? "dark" : "light");
+    }
+
+    if (localStorage.getItem("h24_theme") === "dark") {
+      document.body.classList.add("dark");
+      document.getElementById("themeBtn").textContent = "☀️";
+    }
+
+    function updateClock() {
+      const now = new Date();
+      const opts = { weekday: "short", month: "short", day: "numeric", year: "numeric", hour: "2-digit", minute: "2-digit" };
+      document.getElementById("liveClock").textContent = now.toLocaleString("en-IN", opts);
+    }
+    updateClock();
+    setInterval(updateClock, 15000);
+
+    async function fetchWeather(lat, lon) {
+      const pill = document.getElementById("weatherPill");
+      try {
+        const res = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true`);
+        const data = await res.json();
+        const t = Math.round(data.current_weather.temperature);
+        pill.textContent = `⛅ ${t}°C • Live`;
+      } catch (e) {
+        pill.textContent = `⛅ 24°C • Clear`;
+      }
+    }
+
+    function changeCity(val) {
+      const [lat, lon] = val.split(",");
+      fetchWeather(lat, lon);
+      showToast("Location updated");
+    }
+    fetchWeather(26.15, 85.90);
+
+    function setTab(tab) {
+      state.tab = tab;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".nav-item").forEach(b => b.classList.remove("active"));
+      const topBtn = document.getElementById("tab-" + tab);
+      const navBtn = document.getElementById("nav-" + tab);
+      if (topBtn) topBtn.classList.add("active");
+      if (navBtn) navBtn.classList.add("active");
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function setCategory(cat) {
+      state.category = cat;
+      state.tab = "home";
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.getElementById("tab-home").classList.add("active");
+      document.querySelectorAll(".nav-item").forEach(b => b.classList.remove("active"));
+      document.getElementById("nav-home").classList.add("active");
+      render();
+    }
+
+    function onSearchInput(val) {
+      state.search = val.trim().toLowerCase();
+      document.getElementById("searchClear").style.display = state.search ? "block" : "none";
+      render();
+    }
+
+    function clearSearch() {
+      document.getElementById("searchInput").value = "";
+      onSearchInput("");
+    }
+
+    function toggleBookmark(id, event) {
+      event.stopPropagation();
+      if (state.bookmarks.includes(id)) {
+        state.bookmarks = state.bookmarks.filter(x => x !== id);
+        showToast("Removed from bookmarks");
+      } else {
+        state.bookmarks.push(id);
+        showToast("Saved to bookmarks");
+      }
+      localStorage.setItem("h24_bookmarks", JSON.stringify(state.bookmarks));
+      render();
+    }
+
+    function shareArticle(id, event) {
+      event.stopPropagation();
+      const art = ARTICLES.find(a => a.id === id);
+      if (!art) return;
+      if (navigator.share) {
+        navigator.share({ title: art.title, text: art.desc }).catch(() => {});
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(`${art.title} — Headline 24`).then(() => showToast("Headline copied!"));
+      } else {
+        showToast("Share ready");
+      }
+    }
+
+    function openArticleModal(id) {
+      const art = ARTICLES.find(a => a.id === id);
+      if (!art) return;
+      const isSaved = state.bookmarks.includes(art.id);
+      const fallback = makeSvgThumb(art.category, art.thumbText);
+      document.getElementById("articleModalContent").innerHTML = `
+        <div class="card-red-bar">
+          <div class="red-bar-left"><span class="pulse-dot"></span><span>${art.breaking ? "BREAKING NEWS" : art.category.toUpperCase() + " NEWS"}</span></div>
+          <span class="source-pill">${art.source}</span>
+        </div>
+        <div class="card-img-wrap">
+          <img src="${art.image}" alt="${art.title}" onerror="this.onerror=null;this.src='${fallback}'" />
+        </div>
+        <div class="modal-pad">
+          <div class="meta-row">${art.category} • ${art.date} • ${art.time}</div>
+          <h2 style="font-size:1.3rem;font-weight:900;line-height:1.3;margin-bottom:10px;">${art.title}</h2>
+          <p style="font-size:0.95rem;color:var(--muted);line-height:1.6;margin-bottom:16px;">${art.desc}</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="action-btn ${isSaved ? "saved" : ""}" onclick="toggleBookmark(${art.id}, event); openArticleModal(${art.id});">${isSaved ? "🔖 Saved" : "🔖 Bookmark"}</button>
+            <button class="action-btn" onclick="shareArticle(${art.id}, event)">↗ Share</button>
+          </div>
+        </div>
+      `;
+      document.getElementById("articleModal").classList.add("open");
+    }
+
+    function closeArticleModal() {
+      document.getElementById("articleModal").classList.remove("open");
+    }
+
+    function openInstallModal() {
+      document.getElementById("installModal").classList.add("open");
+    }
+
+    function closeInstallModal() {
+      document.getElementById("installModal").classList.remove("open");
+    }
+
+    function toggleBriefing() {
+      state.briefingOpen = !state.briefingOpen;
+      render();
+    }
+
+    function renderCard(art, isHero = false) {
+      const isSaved = state.bookmarks.includes(art.id);
+      const fallback = makeSvgThumb(art.category, art.thumbText);
+      return `
+        <article class="news-card" onclick="openArticleModal(${art.id})">
+          <div class="card-red-bar">
+            <div class="red-bar-left">
+              <span class="pulse-dot"></span>
+              <span>${art.breaking ? "BREAKING NEWS" : art.category.toUpperCase() + " NEWS"}</span>
+            </div>
+            <span class="source-pill">${art.source}</span>
+          </div>
+          <div class="card-img-wrap">
+            <img src="${art.image}" alt="${art.title}" loading="lazy" onerror="this.onerror=null;this.src='${fallback}'" />
+          </div>
+          <div class="${isHero ? "hero-body" : "card-body"}">
+            <div class="meta-row">${art.category} • ${art.date} • ${art.time}</div>
+            <h2 class="${isHero ? "hero-title" : "card-title"}">${art.title}</h2>
+            <p class="card-desc">${art.desc}</p>
+            <div class="card-footer">
+              <span>Source: <strong>${art.source}</strong></span>
+              <div class="card-actions">
+                <button class="action-btn ${isSaved ? "saved" : ""}" onclick="toggleBookmark(${art.id}, event)">${isSaved ? "🔖 Saved" : "🔖 Save"}</button>
+                <button class="action-btn" onclick="shareArticle(${art.id}, event)">↗ Share</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function render() {
+      // Render category pills
+      document.getElementById("catPills").innerHTML = CATEGORIES.map(c => `
+        <button class="cat-pill ${state.category === c ? "active" : ""}" onclick="setCategory('${c}')">${c}</button>
+      `).join("");
+
+      const main = document.getElementById("mainContent");
+
+      if (state.tab === "categories") {
+        const list = CATEGORIES.filter(c => c !== "All").map(c => {
+          const count = ARTICLES.filter(a => a.category === c).length;
+          return `
+            <div class="cat-tile" onclick="setCategory('${c}')">
+              <strong>${c}</strong>
+              <span>${count} daily stories</span>
+            </div>
+          `;
+        }).join("");
+        main.innerHTML = `<div class="cat-grid">${list}</div>`;
+        return;
+      }
+
+      let filtered = ARTICLES.filter(a => {
+        const matchCat = state.tab === "bookmarks" || state.category === "All" || a.category === state.category;
+        const matchBm = state.tab !== "bookmarks" || state.bookmarks.includes(a.id);
+        const matchQ = !state.search || a.title.toLowerCase().includes(state.search) || a.desc.toLowerCase().includes(state.search) || a.category.toLowerCase().includes(state.search) || a.source.toLowerCase().includes(state.search);
+        return matchCat && matchBm && matchQ;
+      });
+
+      if (filtered.length === 0) {
+        main.innerHTML = `<div class="empty-state">${state.tab === "bookmarks" ? "No bookmarked news yet. Tap <strong>Save</strong> on any story to read later." : "No matching news articles found."}</div>`;
+        return;
+      }
+
+      let html = "";
+      if (state.tab === "home" && state.category === "All" && !state.search) {
+        html += renderCard(filtered[0], true);
+        html += `
+          <section class="briefing-card">
+            <div class="briefing-header" onclick="toggleBriefing()">
+              <div>
+                <div class="briefing-badge">DAILY BRIEFING • DEC 22, 2026</div>
+                <div class="briefing-title">Aaj Ki Top 5 Khabrein</div>
+                <div class="briefing-sub">2-minute quick digest</div>
+              </div>
+              <button class="briefing-toggle">${state.briefingOpen ? "Hide ▲" : "Show ▼"}</button>
+            </div>
+            ${state.briefingOpen ? `
+              <div class="briefing-list">
+                ${DAILY_BRIEFING.map((b, i) => `
+                  <div class="briefing-item" onclick="openArticleModal(${b.id})">
+                    <div class="briefing-num">${i + 1}</div>
+                    <div>
+                      <div class="briefing-item-cat">${b.cat}</div>
+                      <div class="briefing-item-text">${b.text}</div>
+                    </div>
+                  </div>
+                `).join("")}
+              </div>
+            ` : ""}
+          </section>
+        `;
+        html += filtered.slice(1).map(a => renderCard(a, false)).join("");
+      } else {
+        html += filtered.map((a, idx) => renderCard(a, idx === 0 && a.breaking)).join("");
+      }
+
+      main.innerHTML = html;
+    }
+
+    render();
+  </script>
+</body>
+</html>
