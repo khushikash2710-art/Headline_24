@@ -1172,6 +1172,25 @@
 
       main.innerHTML = html;
     }
+async function loadLiveNews() {
+  try {
+    const res = await fetch("./news.json?t=" + Date.now(), { cache: "no-store" });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (Array.isArray(data.articles) && data.articles.length > 0) {
+      ARTICLES.length = 0;
+      data.articles.forEach(a => ARTICLES.push(a));
+      render();
+      if (typeof showToast === "function") {
+        showToast("Latest news loaded!");
+      }
+    }
+  } catch (e) {
+    // Offline ya news.json nahi hone par fallback articles dikhenge
+  }
+}
+
+loadLiveNews();
 
     render();
   </script>
