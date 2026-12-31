@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-30T23:08:07.955765+00:00",
+  "updatedAt": "2026-12-31T00:37:24.292725+00:00",
   "articles": [
+    {
+      "category": "India",
+      "source": "The Indian Express",
+      "title": "JNU BTech student from Andhra found dead in hostel room, police probe murder",
+      "desc": "JNU BTech student from Andhra found dead in hostel room, police probe murder The Indian ExpressAndhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances The HinduJNU Student Went For Movie, Returned Alone, Found Dead At Hostel Hours Later NDTVJNU hostel death: Murder case registered amid claims of strained ties between roommates Telegraph IndiaRavi Teja was at brother’s wedding on Dec 3. On Wednesday, he was ‘murdered’ The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbnNSOVVxWE5BSEJWOGp5ZlQ1RGRRN2NJZ1NKSkpYRmtEczZobDN2ckxVUDN6RjZaYnRPWjFwcDVJVkFzMDh0NE5QaFNWQm5nZ1EzSkJLdHJTeUdQRmNyTVBXWmFMb2N6R0tRSVZ3Wl9sN3NVSHdBNi0zOWQ5LWhlcy1BOGJoODFvX3UyVVl5ZDFxSmpJU09TRmFIT1BqajVscGUwQlFiaTJwVk5MZlJIc0J5WmwtQjNQNWdsT1hOZ9IBxgFBVV95cUxPS3NIWHFDSzlLU0U2ckVFb1JyRWplZE1vMXJna2ZYUnBWTXRSMUZocER2Y29xUHRNRGVuOUlRcVpBNE01aGNxajVyQ1ByMDZhVFZ5WlgxY0ZlTXJHSmxudDUza2NfeGRMMlhlT1FPOF9wbDdIZTVSYllsZlVqV3lXVmVoUTBEbDNHWUhrQ2tWOWpkNkVuZUIyby1Pb0NkaG9pVTdUaFpGSTRwdHhPTmRxNVFFei0ya2s1NFBUTEcwRDM1V3kyelE?oc=5",
+      "publishedAt": "2026-12-30T20:50:00+00:00",
+      "date": "Dec 30, 2026",
+      "time": "08:50 PM",
+      "id": 1,
+      "breaking": true,
+      "thumbText": "JNU BTech student from Andhr"
+    },
     {
       "category": "Bihar",
       "source": "The Times of India",
@@ -10,8 +23,8 @@
       "publishedAt": "2026-12-30T20:09:00+00:00",
       "date": "Dec 30, 2026",
       "time": "08:09 PM",
-      "id": 1,
-      "breaking": true,
+      "id": 2,
+      "breaking": false,
       "thumbText": "Tejashwi attacks govt over c"
     },
     {
@@ -23,22 +36,35 @@
       "publishedAt": "2026-12-30T20:02:06+00:00",
       "date": "Dec 30, 2026",
       "time": "08:02 PM",
-      "id": 2,
+      "id": 3,
       "breaking": false,
       "thumbText": "Live Cricket Score, Schedule"
     },
     {
-      "category": "India",
-      "source": "NDTV",
-      "title": "Delimitation Commission Formed: Led By Ex-Top Court Judge SC Sharma, Poll Body Chief Gyanesh Kumar A Member",
-      "desc": "Delimitation Commission Formed: Led By Ex-Top Court Judge SC Sharma, Poll Body Chief Gyanesh Kumar A Member NDTVCentre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson The HinduJudicial experience, election administration come together in delimitation panel ThePrintDelimitation Commission formed to redraw Lok Sabha, Assembly seats; CEC Gyanesh Kumar among members The New Indian ExpressCentre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission Live Law",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWlpGSGcyUlo0Nk00MmhVbWFSM0gtb0J1SjZaSV9BM2RJdnhlNl9idmhBa0d4dXY3TVpfd0VXTjE3THlMdUx2TDFMcmhMMGl2cHBlQ0haZk1HcDV6T2VTSTVCZ2k3Q3ZZLTB2b0dkYXRuUTNVZWhiaWVBbW5UXzBrOUM1TUFESjhKRFJBNTFZakhHTHJ2SW5laXRNZGlfOVRGd3pvaExWMkdXWGZ1VUQxbUo2amh4OUhjamZ4Ri15MFU0RlRDNnVoSjRNdHFwZFVFQ3pjUU5JdWNmc0doSnVqbzlZLTZOMWpFektXUC02emNnV1JyVC1ReWZnT0o0R1ZL?oc=5",
-      "publishedAt": "2026-12-30T18:53:56+00:00",
+      "category": "Sports",
+      "source": "The Times of India",
+      "title": "World Blitz Chess Championship: No medal for India as Magnus Carlsen extends his own record with 10th title",
+      "desc": "World Blitz Chess Championship: No medal for India as Magnus Carlsen extends his own record with 10th title The Times of IndiaCarlsen Wins 10th World Blitz, 22nd World Title; Zhu Wins Women's Final Vs. 11-Year-Old Chess.comFIDE World Blitz Championship 2026: Magnus Carlsen makes it ten as Bodhana Sivanandan reaches the Women’s World Blitz final at just 11 – International Chess Federation FIDEWorld Blitz Chess Championship 2026: Carlsen beats Ediz to clinch record-extending 10th title SportstarCarlsen reigns supreme with 10th world blitz title, Indian GMs miss knockouts ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPT0FnUHRHdFl2b1ZCZzlwRGNaQ012Tnd3ckNUNHd0RFk3RFRGaktWQzVUWnVJeUowRHpUSEhuQnVwWmxLb3FTNnFURVZxdm1JZmxTeXVqQm1CYUl3R1h5VFhURG5MckhWNzE5TERJV2JDeDdKeDh2emFvYm1qcENDUy1oOV9xMkRFYnNuQWFFbWdqMmQ5TUJPS0tack51OWRDRTQ2a21HeWF1SHJSR3pCLWJqTDV1Sm5xdl9CcEdBd0UtWWVBbnE2VnhGYlg5aHBiR0VNLXlsRGFaTDVBdFlLRjV5S3RWUldqa2RHeHJZcW9MLVZlV3JEZmNxSERqcUFUWUxsRmJYZWxJeGR2bGc?oc=5",
+      "publishedAt": "2026-12-30T19:13:00+00:00",
       "date": "Dec 30, 2026",
-      "time": "06:53 PM",
-      "id": 3,
+      "time": "07:13 PM",
+      "id": 4,
       "breaking": false,
-      "thumbText": "Delimitation Commission Form"
+      "thumbText": "World Blitz Chess Championsh"
+    },
+    {
+      "category": "India",
+      "source": "The Hindu",
+      "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
+      "desc": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson The HinduJudicial experience, election administration come together in delimitation panel ThePrintDelimitation Commission Formed: Led By Ex-Top Court Judge SC Sharma, Poll Body Chief Gyanesh Kumar A Member NDTVDelimitation Commission formed to redraw Lok Sabha, Assembly seats; CEC Gyanesh Kumar among members The New Indian ExpressIndia forms panel to redraw electoral boundaries under Modi’s overhaul Arab News",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdnZaeE1ISUlUdFIydFMtRjFpYmstY01oSmpQSmZycEdwR1FHRlgtVVktbExsbFpKVnlyVEludk9hckYwVUVCSTl6cU5VaG01ZDVQS09DT0x1bGt5QWd5RUwzYnNXNVJ3czZyVXF6ek1FOFRodmRKNDM2bFBrZ0hhOWk1d2VnSjR3Yjd5elN3Q05aQUI1dEtIcWFWWllHU2N3R2ZZQzJMX29idnpfTndMOWlRVVRXMGdFX0o5bXFvakZ1OTVZTEtSQjRGcjhuRXpPUjkweUlodjNpUFc4b1VTcUhSSU41Tl9KaGFKN1Fld184akYyZno5US0tVmttSnVsX0d5STMyZTdramotQlHSAZQCQVVfeXFMT3ZEX3lkQW9jQUNkZ0paWjRJTEctSXVRcXlmby15bHk1RHczbmp2Q1NYVUNSeGVNcnc0aUY5ZjByd1VHMVNwaExmRzNyaE5XTWt2cFdkdHV0WkhwOEtiQ1V2RmpUaWN6NnI1Q0ZieE1COUFmeWdINXBwUHI3REdYYzNrN1o0VGNMczV0VDc4Z2FzZVFTVTlxVkM0SHdXbzNHTW9iczc5N0lERmtGNVlLWDFabU5Ga1JzLWFnSllfNEZGY2R3NkRTR2JsQU10Q3R5U3p3N1Q3SkVSanZQcExqUUpuNlRWN2NiSkg5LVB0YnZRWmNMM0o2cHdjWjlwTGJSVmlfcjBnQ2J0RGZveEhkZVQxR196?oc=5",
+      "publishedAt": "2026-12-30T18:47:28+00:00",
+      "date": "Dec 30, 2026",
+      "time": "06:47 PM",
+      "id": 5,
+      "breaking": false,
+      "thumbText": "Centre constitutes Delimitat"
     },
     {
       "category": "Entertainment",
@@ -49,22 +75,9 @@
       "publishedAt": "2026-12-30T18:14:00+00:00",
       "date": "Dec 30, 2026",
       "time": "06:14 PM",
-      "id": 4,
+      "id": 6,
       "breaking": false,
       "thumbText": "AICWA slams Neetu Kapoor and"
-    },
-    {
-      "category": "Sports",
-      "source": "Chess.com",
-      "title": "Carlsen Wins 10th World Blitz, 22nd World Title; Zhu Wins Women's Final Vs. 11-Year-Old",
-      "desc": "Carlsen Wins 10th World Blitz, 22nd World Title; Zhu Wins Women's Final Vs. 11-Year-Old Chess.comFIDE World Blitz Championship 2026: Magnus Carlsen makes it ten as Bodhana Sivanandan reaches the Women’s World Blitz final at just 11 – International Chess Federation FIDECarlsen reigns supreme with 10th world blitz title, Indian GMs miss knockouts ThePrintWorld Blitz Chess Championship 2026: Carlsen beats Ediz to clinch record-extending 10th title SportstarAfter controversy in semis, Magnus Carlsen claims 10th World Blitz title The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGVFM2lVUlRVQ0xkbVNaZE50VzRNN1hfNEtLc1hET0c4WUJMaC1tT0syNng0Z2RUb0FZTXQ0alF4QUpzRUVCeUdqX3Ytblh2U1BtTDJfcmR4TGFhd3draWZPLTNzS0c5eXhaNlFpNkNSWjY3a3kyckJNNGRzUWlPNE1sV0VkVUNZVmpfOFc0WEtMQnM?oc=5",
-      "publishedAt": "2026-12-30T18:09:48+00:00",
-      "date": "Dec 30, 2026",
-      "time": "06:09 PM",
-      "id": 5,
-      "breaking": false,
-      "thumbText": "Carlsen Wins 10th World Blit"
     },
     {
       "category": "Technology",
@@ -75,7 +88,7 @@
       "publishedAt": "2026-12-30T17:31:02+00:00",
       "date": "Dec 30, 2026",
       "time": "05:31 PM",
-      "id": 6,
+      "id": 7,
       "breaking": false,
       "thumbText": "Apple's titanium iPhone 20 P"
     },
@@ -88,7 +101,7 @@
       "publishedAt": "2026-12-30T17:10:48+00:00",
       "date": "Dec 30, 2026",
       "time": "05:10 PM",
-      "id": 7,
+      "id": 8,
       "breaking": false,
       "thumbText": "Tamil sleeper hit Irandu Vaa"
     },
@@ -96,12 +109,12 @@
       "category": "Business",
       "source": "TechCrunch",
       "title": "The worst hacks, breaches, and cyberattacks of 2026",
-      "desc": "The worst hacks, breaches, and cyberattacks of 2026 TechCrunchThe year when AI's promise collided with digital security's worst fears Business StandardHow nations were hacked in 2026 The HinduCybercrime in 2026: An Industry That Keeps Breaking Records Security Affairs2026 data breach statistics: 13 cases made up 51.2% of the total Hacked.com",
+      "desc": "The worst hacks, breaches, and cyberattacks of 2026 TechCrunchThe year when AI's promise collided with digital security's worst fears Business StandardHow nations were hacked in 2026 The HinduCybercrime in 2026: An Industry That Keeps Breaking Records Security AffairsThe biggest data breaches of 2026 and what the numbers miss Hacked.com",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTkI0bTg1Q2hEVGs1b1pLWlpULWRzdmFYWllPVnJMdHZIVFJxUFFhUEtNOUdsQTRhNVNxT1UzcDZrMWlNekJNc1V1N1pkT2FWUHkwa0l1Vy1HQW5MVHRRSmZoQlRrYzJibWFobktEU3VPcmRnV0U5ZUFSWXdxWFNuYmJocXMwZUFLZzR5eg?oc=5",
       "publishedAt": "2026-12-30T17:05:00+00:00",
       "date": "Dec 30, 2026",
       "time": "05:05 PM",
-      "id": 8,
+      "id": 9,
       "breaking": false,
       "thumbText": "The worst hacks, breaches, a"
     },
@@ -114,7 +127,7 @@
       "publishedAt": "2026-12-30T16:01:01+00:00",
       "date": "Dec 30, 2026",
       "time": "04:01 PM",
-      "id": 9,
+      "id": 10,
       "breaking": false,
       "thumbText": "Report: Samsung will unveil "
     },
@@ -127,7 +140,7 @@
       "publishedAt": "2026-12-30T15:48:18+00:00",
       "date": "Dec 30, 2026",
       "time": "03:48 PM",
-      "id": 10,
+      "id": 11,
       "breaking": false,
       "thumbText": "Google brings Connected Apps"
     },
@@ -135,12 +148,12 @@
       "category": "World",
       "source": "Al Jazeera",
       "title": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
-      "desc": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire Al JazeeraRussia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow The HinduKyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce ReutersTrump Says Putin Wants Peace, But Russian Strikes Pound Ukraine NDTVTrump discusses Ukraine conflict, prisoner swap in phone call with Putin CGTN",
+      "desc": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire Al JazeeraRussia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow The HinduTrump Says Putin Wants Peace, But Russian Strikes Pound Ukraine NDTV1,352 Ukrainians released in exchanges with Russia this month: official XinhuaRussia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins AP News",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
       "publishedAt": "2026-12-30T15:42:56+00:00",
       "date": "Dec 30, 2026",
       "time": "03:42 PM",
-      "id": 11,
+      "id": 12,
       "breaking": false,
       "thumbText": "Russia and Ukraine begin pri"
     },
@@ -153,7 +166,7 @@
       "publishedAt": "2026-12-30T15:34:00+00:00",
       "date": "Dec 30, 2026",
       "time": "03:34 PM",
-      "id": 12,
+      "id": 13,
       "breaking": false,
       "thumbText": "Patna gets Bihar’s first ‘wa"
     },
@@ -166,7 +179,7 @@
       "publishedAt": "2026-12-30T15:32:00+00:00",
       "date": "Dec 30, 2026",
       "time": "03:32 PM",
-      "id": 13,
+      "id": 14,
       "breaking": false,
       "thumbText": "Bihar Police reshuffle: 43 I"
     },
@@ -174,27 +187,14 @@
       "category": "Technology",
       "source": "The Times of India",
       "title": "iPhone 18e may be the first Apple's 'e' lineup model to get Camera Control button",
-      "desc": "iPhone 18e may be the first Apple's 'e' lineup model to get Camera Control button The Times of IndiaThe iPhone 18, 18e and Air 2 are rumored to launch in early March - GSMArena.com news GSMArena.comiPhone 18e tipped to get Camera Control button, could launch in spring 2027 91MobilesApple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch ForbesThe budget iPhone 18e is reportedly getting at least one new premium camera feature PhoneArena",
+      "desc": "iPhone 18e may be the first Apple's 'e' lineup model to get Camera Control button The Times of IndiaThe iPhone 18, 18e and Air 2 are rumored to launch in early March - GSMArena.com news GSMArena.comiPhone 18 vs iPhone 17: Expected differences PhoneArenaiPhone 18e tipped to get Camera Control button, could launch in spring 2027 91MobilesApple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch Forbes",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQWExYWZFU003dTF2RXBVQXJ5a3BJNWl0a0hTX1pYTVRCQ05NNnRIazJWdnlrR1ZuVzRwbk90d2N1dDFpcTd3SnIzZ0JvWFFzRDBiSmM3RGQwU3dGOHlhM1drSkstdEZ6THZhTDZUQkJFQUJfRXRlVWY5NWdEZmVxU3BFV00zcmZ2eHFPTFNOUjU4UlFSaGYtSi1WbV9QSGk1OVJlcUtuU0JHTkE2ZG1UemFZRlJrX09TWDlsbTJvcnNIM1FmTkxaOGZWSHV1MGZzb3BaQngtMjdmRTVZUHBWYUtIZ3htMVliVUNpM0t3Y09ua1ZPZzJj0gH8AUFVX3lxTE84eU9UT0REa3BLLVhEVFBEY1hTMU8ydGFzV0dvTmJyNjlaN3VYaXhfVzJjMHJZSjVHYjlDQVVBV1RrR0picWtaUGVDVFNOWkVaSXg2Zll6OWd0MzBDVjB2NkMtV2Z0SWU3eTdKR1ZFUy1jNU9ySU1aUVdUMFZxTVVhQlRBMDMyWHZwYk0tdXJ4S1NtZURRcEpYOFdySFZuSkl3VTJ6MENzSDc3UTdFOG1EVllrZm5oeDg2dFVyRWt2a05fbjBSeE1zWG5fc3M2QXBRalNTTm9DY0ZVcmw1SHM2Y1pMRzhyalRfeDY3RmRPa2dRdzE2Q3dZa1lpZQ?oc=5",
       "publishedAt": "2026-12-30T15:22:00+00:00",
       "date": "Dec 30, 2026",
       "time": "03:22 PM",
-      "id": 14,
-      "breaking": false,
-      "thumbText": "iPhone 18e may be the first "
-    },
-    {
-      "category": "World",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "title": "Russia Pounds Ukraine's Power Grid Hours Before New Year Cease-Fire",
-      "desc": "Russia Pounds Ukraine's Power Grid Hours Before New Year Cease-Fire Crude Oil Prices Today | OilPrice.comNew Year ceasefire takes effect hours after deadly Russia-Ukraine strikes CNNUkraine hit by huge missile and drone attack shortly before ceasefire with Russia began The GuardianRussia fires missiles on Kyiv, hours before New Year truce The HinduUkraine war: New Year ceasefire begins DW.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZFVxbzBPZmlnQm9zdmtHVlRKTVZCS0txdms4alg3OFA2NFk5ZXpMakZPdnRzRFBvQVRyeF9BUGd0VGpWZWxVQnJ6cGRSUEl6b2U0N0NFeVA3a2Q2UFE3ZXMxZ0p5NkFXdzl3NGdPOXlOLS0yTUhFcFBmaUhjTHp1WDVPVXpfRFdyU2hVRWRSeWtiVVdKWUZqcmJpeDZHeEdxYkpkUFhYUlZCTldtMU5OS2ZVcVfSAboBQVVfeXFMUHdLZ1U5UThOTnpsSlh5enVNNG50NWtrV3F2enhnRlhHbVdrRk1HM3BEWnh1YWtwQ0NUbE5XWFNGOHZhYVdabzJFaUpxYTB3WkFrOUYza3JkcmxEaU9UWE9OQVlHNGs4c1JWeExKbGs1ZThVczBhTHZsZGwtVzZQRU84SXdmNnU5RnJzVHlwUGZ3TXo3VlMtODNrWFhJS19ZOFZGNXhiaG0teElKUVdfMlEwSXhDYjYzcGl3?oc=5",
-      "publishedAt": "2026-12-30T15:00:00+00:00",
-      "date": "Dec 30, 2026",
-      "time": "03:00 PM",
       "id": 15,
       "breaking": false,
-      "thumbText": "Russia Pounds Ukraine's Powe"
+      "thumbText": "iPhone 18e may be the first "
     },
     {
       "category": "World",
@@ -224,16 +224,16 @@
     },
     {
       "category": "Business",
-      "source": "Moneycontrol.com",
-      "title": "Gold loan stress shifts to bigger-ticket borrowers; share of loans above Rs 5 lakh more than doubles: RBI",
-      "desc": "Gold loan stress shifts to bigger-ticket borrowers; share of loans above Rs 5 lakh more than doubles: RBI Moneycontrol.comGold loans drive NBFC retail credit growth to 29.5% in FY26: RBI report The HinduNBFCs' share of delinquent borrowers in fresh gold loans doubles in two years: RBI bfsi.economictimes.indiatimes.comIndia's banks are strong, but rising stress in gold lending and household indebtedness are big concerns: RBI The New Indian ExpressFSR flags Gold loan stress, cyber risks and external shocks to financial stability BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMno4TjdqVDRocWgtb1VRYm5fU3lDOUs1WFcxd2tXeUJqMkVzSXcxeFpxZ1F2empkbFZfdEtLRmZvOC1LbVlybnprcldwXy05dHRDb3VSdDdMRTZoTVFuSE1Ud2kwaHZWMG9aU0N6YVFZYUtYM1VWVlpJbGg5NDFpTjFNZ3JIc3Noc2l2WEZQVDM3b3p4WTNoWngxRzBLNG1IaHhmS2JSWU1keVRQNExZd2FKcWdiZ1VxYkl0cVduZWlXMUR2YklScGpQRXNENEJNdTVaV1F6SkR3WnF0SGJrNGFHVGRsY1VyMHJwOFZWaFhPS3lBejgyNzdWbWZZTWpxSHfSAYcCQVVfeXFMUGlrX29PYktOajhkV05vUVlnZElOTEhDRE9fYVprclpCY2FZdlYwSmcwbEtvSUtkeFVCTUhNdk9QZzZKN01sS1d5NFdzRjVwWjFERHpxR2plRm90dVFKM1RLQ2FiMHNCZWNKME55NGVfMTl3S2gzeUhyRnpkYlBnRTdKbXZHd1Fsazh4MDl3LTFUTGZjcE9ndk1xQ2FZdnN0eG5ma3lTb3FJZEd1OE9UWHdHUjFXMnhDUFl5WUdxT2xlUjBvYkJKbVRtVmRidGFiczI3cHpybHBrZWVSYmRTdjg0bF8zMXAzQnNMWndDUG0yaklrV2V3R0dXWENQcEpYakF6VTl0UE0?oc=5",
-      "publishedAt": "2026-12-30T13:07:40+00:00",
+      "source": "The Times of India",
+      "title": "Tata Trusts row: Charity commissioner seeks full records of Neville Tata's appointment as trustee",
+      "desc": "Tata Trusts row: Charity commissioner seeks full records of Neville Tata's appointment as trustee The Times of IndiaTata Trusts: Commissioner seeks minutes of meeting appointing Neville Tata as trustee Telegraph IndiaTata Trusts dispute: Charity Commissioner asks SRTT to expand board to six, drop two perpetual members The HinduCharity commissioner seeks records on Neville Tata's induction into SDTT Business StandardKey Tata Trust Gets Regulator Nod to Appoint Members by Jan. 15 Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZVBiUlFxR2NvalI1cDl1WGxHUTNOc3M2OC11dlQ1R2dUbTUzMm9fa05sZENBQi1pTk5scklLYlAzTzRNVFlEZGowRENuVC1LcUh2c3VFc2tpbUlnbVRqVlQwVmlnU1hJUXdnTF9NMTdqM0FDanM4alJwS1BTUE9BakQybXAxWTM1eHZiNGlkRHRrX2Y2aVZ4OVdPRmJwSXF0OHNvZW11TXRKZkhrVGpOZWRZajBRRkNHZExCbVhZY2VzVG5QaUFaSE9ibWFFRlVBS3h6d2tzVjB1OXBiX2xNLW1UMTl5eTFWVXVieWlzeFRKMHA5bmVOY2dCZUlncnZTQUlKcVhMdU82UG9RWUE?oc=5",
+      "publishedAt": "2026-12-30T13:26:00+00:00",
       "date": "Dec 30, 2026",
-      "time": "01:07 PM",
+      "time": "01:26 PM",
       "id": 18,
       "breaking": false,
-      "thumbText": "Gold loan stress shifts to b"
+      "thumbText": "Tata Trusts row: Charity com"
     },
     {
       "category": "India",
@@ -265,7 +265,7 @@
       "category": "Business",
       "source": "WSJ",
       "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
-      "desc": "Sumitomo Mitsui to Take Control of India’s Yes Bank WSJJapan's SMBC to become Yes Bank promoter with 62% stake for Rs 53,180 crore Telegraph IndiaYes Bank Board approves ₹53,180 crore investment by Japan’s SMBC The HinduSMBC to increase YES Bank stake from 24.9% to 62% through ₹53,180 cr infusion BusinessLineJapan’s SMBC to take control of YES Bank in Rs 69,928-crore deal, India’s biggest banking investment ThePrint",
+      "desc": "Sumitomo Mitsui to Take Control of India’s Yes Bank WSJYes Bank board clears SMBC deal, paves way for Japanese lender to become promoter Telegraph IndiaSMBC to get controlling stake in Yes Bank with record ₹53.2K cr infusion Business StandardYes Bank Board approves ₹53,180 crore investment by Japan’s SMBC The HinduSMBC deal to help Yes Bank grow faster: CEO Vinay Tonse The Times of India",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FGRkF1bXdnNG9wbWxxZE93c1ExSVFKdkxrVkQwY1RBSHZrT2lpbTRaTnNjMGVwd0hOa3BSSzU5NWFPUnBGN18tZXVIeENaNmIwYUN2b2lnb0VYckdyQ2pfelctb2FYY2puVVNGYldrRC1QT21xSkE0eDREYjBEdnJNU19tVXpKQVVxV21xcWc0TlNZNUwxc2dnMA?oc=5",
       "publishedAt": "2026-12-30T11:09:00+00:00",
       "date": "Dec 30, 2026",
@@ -273,6 +273,19 @@
       "id": 21,
       "breaking": false,
       "thumbText": "Sumitomo Mitsui to Take Cont"
+    },
+    {
+      "category": "World",
+      "source": "The Hindu",
+      "title": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
+      "desc": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report The HinduChina's Dam, Pak Backing Undercut PM Modi Visit Gains: Pentagon Report NDTVChina sought to mend India ties but support for Pakistan during Op Sindoor hurt efforts: Pentagon Scroll.inFewer troops at LAC, but Beijing’s Arunachal claim, support to Pakistan cloud India-China thaw—Pentagon ThePrintPentagon flags Arunachal claim, Tibet dam, and Pakistan support will ‘undercut’ China’s India outreach BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOR0xXbGRWM0RnaUFSZDdoaWYxeWR2RjlEaVgxY1NXaVJ4cERrZDNPcmZidF9yLTFPRXM2WHZPRExXMV9sRmE3Z3ExRzBhSzFOWTlDNi1yazRqanpUT1hnTVBUTENvS01KNVhYM0RmWVU0SE90UldUbnFlald0cng0UWpKMlREaXhPV3BlbzR4NXVqdmVjVWI2aFI3di1oc3pKMERyWlcySHNGb0l2OGVUdmhhVk9FSWMtVUc3am1WdDZraEc1ckdyMHN4UmNscWI5ZjJwVF92RHNNcVJFQWRDbzVLWnVHNTJlT1ZBZmRoQ0lCd0JFYmhv0gH-AUFVX3lxTFBpZlNnQU13aWh1WjlPbU9lNHpNMzJ3NFlUeDZrSVA5Y3E0WFphOTZSdUJIa0RzV19jYjVqZ2FFNC1MWFJnaG94S0lpNUJPdmVKT3BzUV94NkZsbk9fUXVLNHRDV2U0c1Zob1pWd1lnTXhBY2g1Vi1FcWdJVG9rc3dGell6dlhwVEJWVHk5VzRnc0lzT3doN2lpWWVmTTFYbWVkamYzdGNsNmtoempKUnR2X19FUml6cHZYNFNNajRzZUp2NWNXYVVwRk5qbTdsb00yVWJjcmh1NmNoX1l1eWtjSzNORkw5ZVg3bFlwNHRxZ3B2Wkp2SGR0NFJkWVhB?oc=5",
+      "publishedAt": "2026-12-30T10:55:50+00:00",
+      "date": "Dec 30, 2026",
+      "time": "10:55 AM",
+      "id": 22,
+      "breaking": false,
+      "thumbText": "China’s support to Pakistan,"
     },
     {
       "category": "Entertainment",
@@ -283,7 +296,7 @@
       "publishedAt": "2026-12-30T10:23:32+00:00",
       "date": "Dec 30, 2026",
       "time": "10:23 AM",
-      "id": 22,
+      "id": 23,
       "breaking": false,
       "thumbText": "King Crosses 400 Crore World"
     },
@@ -296,22 +309,22 @@
       "publishedAt": "2026-12-30T09:45:36+00:00",
       "date": "Dec 30, 2026",
       "time": "09:45 AM",
-      "id": 23,
+      "id": 24,
       "breaking": false,
       "thumbText": "2026 Review: AI's big fundin"
     },
     {
-      "category": "India",
-      "source": "The Hindu",
-      "title": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
-      "desc": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances The HinduJNU Student Went For Movie, Returned Alone, Found Dead At Hostel Hours Later NDTVJNU hostel death: Murder case registered amid claims of strained ties between roommates Telegraph IndiaRavi Teja was at brother’s wedding on Dec 3. On Wednesday, he was ‘murdered’ The Indian Express'He was intelligent, soft-spoken’: Family of JNU student found dead in hostel | India News Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQejlkcUZySkt6UlI2cnVaTC1GTy1jMXpqV2xJNTY0cDhMSXc4RVJhb1NsT29BSnFnUUR5c21TLU5wbDlpdW54cUpPcTZaRFhpYTJIemdoMjd3Y3RPanlZbTdYc2tKOXp1RWZYbzh5dF9VdW5tY0g1MzhoMElfYkNTMjNYRFNSRC1FNUt4Mml4RTlzY1hlTzloTVlYU1F2YXM1cTlVSHgyb3Fxa24yOWlCTlp5MTJvclNjYzhjSHpvbEhPVlVIRFlLNkMzZmhEbkV3TTdsLUREZFTSAd8BQVVfeXFMTWdkSDRLcllQZ2V6U29GTlM0SERCWUpIa2lCeEFFV3NRajdsdzF3aHZia3AzZzhESmhhbGZvX3ZnVERDNWhsdjJ1WTdFT3ZIN0dtRjhPSE1jYlRCNzlUVkJoaWhfcHVEMHlDbGxDVklyZDFIVVBLci1pbzNNRFFXQk80QWpyT2Z5S0JrZ1NPVVF2TUo5RVZEd0VTSHBaY3M0OHMxbkxHU0NJc2U5cjcyOTBUQTRxQzRHYUtxbnlYX1JqX05uZzcxVjE2VGdvbHluMThkRU5jSEVYSmprV3pIaw?oc=5",
-      "publishedAt": "2026-12-30T09:41:31+00:00",
+      "category": "Sports",
+      "source": "Cricinfo",
+      "title": "WTC final race: South Africa almost there; New Zealand, Australia, India in the hunt",
+      "desc": "WTC final race: South Africa almost there; New Zealand, Australia, India in the hunt CricinfoMelbourne Test draw boosts India's WTC final chances ahead of series against Australia Telegraph IndiaRoad to WTC27 Final: Scenarios for each team in the running | ICC World Test Championship ICCWTC 2025-27 Points Table after AUS vs NZ 3rd Test – Australia final qualification hopes sink further SportstarCan India Still Reach WTC 2027 Final? Qualification Scenarios For All 4 Contenders Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVUV0TzU0eF9IbTVWd0dudnZRM0k0OUlFeVZwQzVQVzUtTTFqX251bXdIX1NvenBNMWhtSXhSRFloc3NDc1ZzVkNXZEx5ekhXQjVRYXpncWZELWhob1FNa0ZUWjBaUU13NnlwT1BpeGhwZV9oZTlzMUxYUGl2a2hkYWZncjM5cjkzXy1idXVMRHp4aEoxQUIzbG9pUTkzaklacXRsYm5KRmxWdTNUUjYzYTd2ek9VZWFrQjUw0gHMAUFVX3lxTE80eGM1WXlGSG1zRGI5YWdSRWYwLS1NQ2dHaTIzX0hHQ3psaFNJVDlQUnQ3S2JMNTNoVWhpR3kxcURHQUdxN0VheFN3SVEtVGFoaHNZcE53dFF5eFJhTi1aM0x1S2laMm9pUEp6eE0yaU1uNV9EUzFvQnZ3cUY1eVhIMXFwVjVrOFVScU40YkRGLThublRwZ1ZmNUhrVXQ4Y1JDMWhCeURZNTZfZktPaTBIcl92RXBDVHExbDhMajlSc0ZqdXVBdFdTSTNIXw?oc=5",
+      "publishedAt": "2026-12-30T09:05:36+00:00",
       "date": "Dec 30, 2026",
-      "time": "09:41 AM",
-      "id": 24,
+      "time": "09:05 AM",
+      "id": 25,
       "breaking": false,
-      "thumbText": "Andhra student found murdere"
+      "thumbText": "WTC final race: South Africa"
     },
     {
       "category": "Entertainment",
@@ -322,7 +335,7 @@
       "publishedAt": "2026-12-30T08:33:47+00:00",
       "date": "Dec 30, 2026",
       "time": "08:33 AM",
-      "id": 25,
+      "id": 26,
       "breaking": false,
       "thumbText": "Dune to show in China after "
     },
@@ -330,12 +343,12 @@
       "category": "Technology",
       "source": "Financial Times",
       "title": "Transcript: What next for tech in 2027?",
-      "desc": "Transcript: What next for tech in 2027? Financial TimesVR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027 BBCTop Tech 2027 IEEE Spectrum16 tech trends to watch in 2027, according to VCs Business InsiderGartner’s Tech Trends Electronics Weekly",
+      "desc": "Transcript: What next for tech in 2027? Financial TimesVR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027 BBCTop Tech 2027 IEEE SpectrumGartner’s Tech Trends Electronics WeeklyWhat will dominate tech headlines in 2027? From Jensen Huang to humanoid robots, make your predictions now Yahoo Tech",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa2FCVzBkUUdYbl9zMkw1b0E1M0YwVEk5MklFZkhkSEEwR01yRjJmNHJCOUZPQ2dTYzdQTzF1em1ESlJRVklfanBzRWtaU1Z1b1BNUjFyR21JTTRMd0VnVnlxOVBKcDBhTWgwSEVsOUFlbVJmaWxRUlUyNTRJWjM4eEJDX0w?oc=5",
       "publishedAt": "2026-12-30T05:05:00+00:00",
       "date": "Dec 30, 2026",
       "time": "05:05 AM",
-      "id": 26,
+      "id": 27,
       "breaking": false,
       "thumbText": "Transcript: What next for te"
     },
@@ -348,28 +361,15 @@
       "publishedAt": "2026-12-30T02:58:53+00:00",
       "date": "Dec 30, 2026",
       "time": "02:58 AM",
-      "id": 27,
-      "breaking": false,
-      "thumbText": "Nifty eyes 30,000; Sensex ma"
-    },
-    {
-      "category": "Sports",
-      "source": "The Times of India",
-      "title": "'At least three Tests': Team India to have a fluid Jasprit Bumrah workload plan for Border Gavaskar Troph",
-      "desc": "'At least three Tests': Team India to have a fluid Jasprit Bumrah workload plan for Border Gavaskar Troph The Times of IndiaJasprit Bumrah expected to play at least first three Tests of BGT The HinduJasprit Bumrah To Play Only Three Border-Gavaskar Trophy Tests? Rediff.com‘He shouldn’t have that power’: Ashwin on who decides the Tests Jasprit Bumrah can skip The Indian ExpressRavichandran Ashwin Wants Jasprit Bumrah To Rethink His International Cricket Priorities NDTV Sports",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYUFvZ2ZLaXhNQTlPWnZQblRoMUJfcVVQN1VvbFlaeGN3YmtWaUJNTWp5WTZ4UjRIeU9ZY1ZPYTJqTEt3SlhCaHJuNEEzUzdkdlhBZWdaUDRqOW56MC13M3BVYUFtdmlneUEyYUVQcWJPamJ5ekNsUGRUTnZJRVJSNGNPX0sxWm5Qc3VNZnZybEw1dFRsOURvbWVYaTFHRzg4Mkl5ZWhVU2hLTkZxc3BSNlRCTzRxdzhkOFFJaHBsSWxZc0d3RFVWOVJRc1dxMzMzZ1BKNUJVa2l6OUd0LU9rSno4bHdjdUZ3VlVqcmpUblhSN2xpMXM4?oc=5",
-      "publishedAt": "2026-12-30T01:30:00+00:00",
-      "date": "Dec 30, 2026",
-      "time": "01:30 AM",
       "id": 28,
       "breaking": false,
-      "thumbText": "'At least three Tests': Team"
+      "thumbText": "Nifty eyes 30,000; Sensex ma"
     },
     {
       "category": "World",
       "source": "The Hindu",
       "title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
-      "desc": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba The HinduTrump says US talking to Cuba 'on daily basis' after strikes BBCUS isolated as UN security council members condemn attack on Cuba The GuardianUS strikes Cuba live: Diaz-Canel says US claim of drone threat ‘ridiculous’ Al JazeeraDoes Cuba really pose a military threat to the U.S.? The Hindu",
+      "desc": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba The HinduUS strikes Cuba updates: Diaz-Canel says claim of drone threat ‘ridiculous’ Al JazeeraTrump has formally notified Congress of Cuba strikes, calls attack ’limited, measured, planned’ The HinduExclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes CNNUS isolated as UN security council members condemn attack on Cuba The Guardian",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjQ1YTZBVUE5elFKd2F0Yk5VbmZJSE51SmN5Qjd1WHREc2NpNWl1SkhtbmdMVFZOVmxkU0dLRmU1aG1fdUtiYXFxQWFQQzlKS2NXYjVGZFJOOG5wWkZYTTVJcnpZa25YcG9RREtiTkx1TXBNblVRR1M5ZDdFeXhaaGhXd1Z2Sk95ak5zRmlXNVBoVDRfTzZsbm52Q0dydVYxMnNwRVY0WlExQTTSAbIBQVVfeXFMUENydU5mS2pEVDhyZ1ZiYkZhLV9GMWpnaFZGTy0zNmlXb2NEalFLUGE0dVBES1hsUzhXa1BTQ0Rob0JLX0w0cDdJYnV6LTBDamRrTC1DX3BfQTRIQUNxeExtSVZQVE1MdVpFd0dUSWc3elY5ZEFsMHVDOVJuRElKWkVKTWsxN2VNbmNrVEV2TVRLeHcySTlTc21CM3N0RHd1WGlVOVA1SloxVWJCaVBwaFljZw?oc=5",
       "publishedAt": "2026-12-30T01:19:19+00:00",
       "date": "Dec 30, 2026",
@@ -382,7 +382,7 @@
       "category": "Sports",
       "source": "India Today",
       "title": "World Blitz: 11-year-old Indian-origin star Bodhana stuns Humpy, rises to second place",
-      "desc": "World Blitz: 11-year-old Indian-origin star Bodhana stuns Humpy, rises to second place India TodayBritish chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final The Guardian11-year-old Brit Bodhana Sivanandan wins silver at World Blitz Chess Championships ESPN IndiaBodhana Sivanandan’s stunning Day 1 at the 2026 FIDE World Blitz Championship. ChessBase India2026 FIDE World Blitz Championships: Despite losing final against China's Jiner, 11-year-old Bodhana creates history The New Indian Express",
+      "desc": "World Blitz: 11-year-old Indian-origin star Bodhana stuns Humpy, rises to second place India TodayBodhana Sivanandan’s stunning Day 1 at the 2026 FIDE World Blitz Championship. ChessBase India2026 FIDE World Blitz Championships: Despite losing final against China's Jiner, 11-year-old Bodhana creates history The New Indian ExpressWorld Blitz Chess Championship 2026: Zhu Jiner clinches women’s title, Bodhana bags silver SportstarBritish chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final The Guardian",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNXNibTFCLUhrWE55a0tGQlJCdmloUTkzQmI3SlBUYmhqZkxoYTR0OU1CQXdEQ0IyYU1QaWZ3ejJyeUxtMmF2UW52d0NsbU5ZVEFUVENFQ2RkcHpfdDNPdzgwNmZNYVNuRENmQmRYSnJELVhxZUpVN0hyVUppVzNJVEFkRXhXMzdDQ01wUUJ4OTNYbkd5Q0d1UmJwSlZnSFAtU3ZpZzNuaGZ2akkwNkhZanJ1LTdMWGlnQzZ1LVVPQ2k2U3g5aUtwdTZHVTYwekJGMDZvbkhPY1U0dTVnQVHSAeMBQVVfeXFMTXJueFdPVHJpQzdRTlc3cklHLTdrREpINHk1RjF1LUtUYzBhQXpxb01abExyZE90YVNNYUlsa0o3TGFuNWZqcmNwTlhjaXdpQ3BBSi1GVkR2dVNuZWVCNldmMU5PTHZDel9nalg3Yl9jVlZzLWJNZVdseUM4eXdQU05tbF8zV3FyZVVYVHVYVWJlb29neGg1LVRvTk9NX1VpcVRhOGxOeHU5THZWREI2SWVUck5mMkhfbkhwMVItaUNMSFR2N3p4djItSi00YXBVank3RGxob1REMmZOc0V1aVRGdFE?oc=5",
       "publishedAt": "2026-12-29T18:18:17+00:00",
       "date": "Dec 29, 2026",
@@ -416,6 +416,58 @@
       "id": 32,
       "breaking": false,
       "thumbText": "US visa woes to AI layoffs: "
+    },
+    {
+      "category": "Education",
+      "source": "Business Standard",
+      "title": "BPSC ASO Mains exam result 2026 announced, Santosh Kumar secures 1st rank",
+      "desc": "BPSC ASO Mains exam result 2026 announced, Santosh Kumar secures 1st rank Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd2ZqZ0hweGdsUVRfMHJobjRidHBfN3BPaTFWNHNlTGpuTmQ2elFvdHZhVUx0YnJIY0xLZUtWSXBHZ0tJNjMwbHE0b3VXNGlyRXNjQmxNNFJONWRRUE1fZngxX2xvbldvaDVPREFqdGlxeDNibU5xd09aT2hsQUtpYmlybU1ob25vY1hiQ1NFT0RKRmpLaWpldDE5NU5YcTdOMGVnaEV6aTBRSjE2djI2eHotSWJhRC1fV01HUFE1eEZ4QVhRLWNHcjhWTERsamkzUTA0Sk5zMnVtaXVj0gHiAUFVX3lxTFBIeFpMR1A2YUdDNFFfNlVuZWIwMzhzbDhJdHRvRHE2eGljLXU3dGotVnBfTDFTWDRGUW5yYVJ3X0pSQ2JEVHgzdFlWRGdSRDJoeGZMRVlLR2xHY25pSlJWU2VDN2lCbC1uMnBCWDZqcXEtV0NzVWdMSkIxVnlJWFBza0tZRm51YTRET1g5LTV4TlVtVnBhTFc4Z2Zza1R1bWgtMmI2QXZxWlU5WUJvdmVYQkpVS0VVOHdiNWZBdTNHeE5BeHlNdlpUeV9zS1VSVlJLcW5yRndpTGFMX2I2V0d5bFE?oc=5",
+      "publishedAt": "2026-10-28T07:00:00+00:00",
+      "date": "Oct 28, 2026",
+      "time": "07:00 AM",
+      "id": 33,
+      "breaking": false,
+      "thumbText": "BPSC ASO Mains exam result 2"
+    },
+    {
+      "category": "Education",
+      "source": "Hindustan Times",
+      "title": "BPSC TRE 4.0 Recruitment 2026: Last date today to apply for 33320 posts at bpsc.bih.gov.in, direct link here | Hindustan Times",
+      "desc": "BPSC TRE 4.0 Recruitment 2026: Last date today to apply for 33320 posts at bpsc.bih.gov.in, direct link here | Hindustan Times Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUUZ6Z1R1alU2d2xEckNJeTROT2lWTTZGN1pzTFJ1ajJDMkVsTWNRRkJOZGh5d1hwTW5PQ1pWcFpONElBY2VyWDVhc09nRThCMmVCM0V1cEJmejc1OTRiRGx4OUM1WU9xbDI0cDlTZXhJR29Ka20xekRmYlIxc1pBcU42TDV0SlBJS0p1WTNoYVJRSFM2dm9HVmFqeHBhQWcwMncyOFRJX0VheTdjYTJ0dHhYZUQtdW83TUtoTEc1MWRWdWxTVkxId2EzdnpGajZKWExmTU5Vc1ZUQ1U4S0ZsdjIxSDZoM0otWFhfanJJVkp4a2JlVVdSdUR2aDFSQ1oxUE5ocUtCWWJHeFBTQlpKbUxn0gGXAkFVX3lxTE5FYUV4V3hPM3l0emdCYmlWLTVnYjZEYWVnOG5zclNqc3Ffbk8yLXBzVjdwWkhNQ2RnOGY3cW9oR3Q0YkdzZ2NrQnk0SWo1bG1rY1NjeF9qUEFxRG9OZmVKeTFZWGdZcXVNaVcyeENuQ0VIUGlPWEh6QlRMYmROX3c2U2JBWkIwSktraGdkYkdld3pyQndoTF9XSTZqUVRYT2tpRnExbnRBVm40ektMVEktYnlyUkRKLUZRczdMYlJRRjVjbjhPWElvTHF1czRpcVRYWTRkVDYxWDdCQWd5VTJyVzZjQXJ3Yk9VNjk4U1BrUVcyRlJIRDZiRGpKS0loTGFkT1pwbEREYTNmVE9XVnRMT1g3STlybw?oc=5",
+      "publishedAt": "2026-10-26T07:00:00+00:00",
+      "date": "Oct 26, 2026",
+      "time": "07:00 AM",
+      "id": 34,
+      "breaking": false,
+      "thumbText": "BPSC TRE 4.0 Recruitment 202"
+    },
+    {
+      "category": "Education",
+      "source": "The Times of India",
+      "title": "BPSC postpones 72nd CCE prelims exam, announces decision through social media post; new date to be announ",
+      "desc": "BPSC postpones 72nd CCE prelims exam, announces decision through social media post; new date to be announ The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQOGVHakpWc1hqQUd2NndBQV9xNlJ0WHA5RmowU0N0Y1NVd1RzSkZFdWd5a0ZETUN6bHlZS3hWYTlrUWhnSnhrME1mdlVVUlN3RDA2cjQyNFEtRGtpcndEQkNVQW9Jem5YWTZ6WlRlS1dqdVdzekxfdlhfalhLWWZKUnc4TXRtUEs5M1N1cXVzTzloVnVndnZhMWRLbmFiVF92ckkzMV82TmxkZUNGMGNzRmx1OEhDMXViaHFGdHp3U0Z0b2NBaXhWY1JxNzVQNi1BdVlVREpQZ3I0R2xORXd0TTVoTTQ3MkI2OUlGSHhQNjEwbVpZS0drX09mcmk5QzJhQXR5d0g4eFkxNnBPemkzWUkzLUV4VkHSAZwCQVVfeXFMTnR4ZFZRdXZRZUhOZXBiOUxNQTJnZm5DRldvaUZEVkJpVjdEejl2RkxBWWd4MERiMEZYQkZNY2wwd0F6WGRDVXpFNEE1QmdvTGotaTdVMDdHTTRfMW9Ocm5QYi1BQWEzTGlCMm5qdDQ2NFgtajZWZm5ZYXZUVWRSN1ViNnNBQkNOaFdMdWhOU0lvRXBYWkhLdzktYTJjWlVWMnV4OVBhZkdENmthWGdEQ2pPWmQ0SkpfYTRMLUNnWU9RX1lPeGtkRkJlNnlIOHpzQjY0RldwN2pGUHJJeXEzanE0dEdPZVVjeTZSczVkdzh0YlRuLVpreHFuWGQxV2pWczVlQVZoV0RXcmMxYTI2UkRHeHRlZnI3UHZJeUg?oc=5",
+      "publishedAt": "2026-10-13T07:00:00+00:00",
+      "date": "Oct 13, 2026",
+      "time": "07:00 AM",
+      "id": 35,
+      "breaking": false,
+      "thumbText": "BPSC postpones 72nd CCE prel"
+    },
+    {
+      "category": "Education",
+      "source": "Hindustan Times",
+      "title": "BPSC TRE 4.0 Recruitment 2026: Registration date postponed, to begin on September 25 at bpsc.bih.nic.in | Hindustan Times",
+      "desc": "BPSC TRE 4.0 Recruitment 2026: Registration date postponed, to begin on September 25 at bpsc.bih.nic.in | Hindustan Times Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdEdtc2c1OF9BS3VfUnBlM0gwM0hQV3kwZktscWZROHZiOEcxVm1YM1hJSUJBYjhsOE5MMnJnRC16bkp4Z0liVWtXR1NBVE82Y2daYVhaSlMxSUd5X0hXWmxvOWlrQlA3TnN4UkQzbnlsaEQzUm9Ob3Atd3VTYTN5bTF5Z0ZzMFBLTWV4RVJReHNteU1xZ3BFQUY0VHFETERHeXoxdDhRVDhGN2tCMlZxaG5FZFJXYW5sR1dHbERsMFNZY3N4ajBUbnNjMXcyZmt6V2Y0Y2tzZDl6d3JsX0dUSldHRll3TmI1UHNTOFJ2a3pld1NBNFFGRER5ZFcwVWZaaGZmaG1VTdIBjAJBVV95cUxPU21Pc2lJSVpTUmtLdXBnaWd6VGU3U3o5UFRYQ2p2VGNWMXBHV01mRUYwYlpFQnpSb2VhdjA4SGVEdmI4TU5veHBrVE5heEliNEpGdkxxZ2tTT0txOXZsWi05UTN0VmR5dzFZVVFERFE1QkxxOWdfT3AtYWpHQVpaalFxUWtRM1d0Mkp0eW5qYXRqV1hHX2VLUVhiT1ZadEdwSkdSYlM4UEx4cE5EVWptR0Z3R21Od0V2WldTYTBSMFFXRFhxamVaTTQwWm1Xamxwd2l0SnpyUFNLMmVqZmVmUzNCYVdDX05NV2FyWDJoUFp5SEpEdVA3X3RwWFZvdGdobUlwQ2tlT0FXTGd0?oc=5",
+      "publishedAt": "2026-09-23T07:00:00+00:00",
+      "date": "Sep 23, 2026",
+      "time": "07:00 AM",
+      "id": 36,
+      "breaking": false,
+      "thumbText": "BPSC TRE 4.0 Recruitment 202"
     }
   ]
 }
